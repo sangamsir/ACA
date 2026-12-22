@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="Apex Career Academy offers premier competitive exam preparation, Spoken English, and digital skill coaching. Call or WhatsApp +91 93359 52611." name="description"/><title>Fees &amp; Plans | Apex Career Academy</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#0B0B0D',
+              900: '#141418',
+              800: '#1C1C22',
+              700: '#272730',
+            },
+            gold: {
+              300: '#FCE08B',
+              400: '#F5C542',
+              500: '#D4AF37',
+              600: '#B08D26',
+              700: '#8A6D1B',
+            },
+            whatsapp: '#25D366',
+          }
+        }
+      }
+    };
+  </script><style>
+    body {
+      background-color: #0B0B0D;
+      color: #F4F4F5;
+    }
+
+    /* Glassmorphism Utilities */
+    .glass-nav {
+      background: rgba(11, 11, 13, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+    }
+    .glass-card {
+      background: rgba(20, 20, 24, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    /* Luxury Gold Gradients */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #FCE08B 0%, #F5C542 48%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-glow {
+      background-color: #0B0B0D;
+      background-image:
+        radial-gradient(circle at 80% 18%, rgba(212, 175, 55, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 12% 88%, rgba(245, 197, 66, 0.08) 0%, transparent 45%);
+    }
+
+    /* Top Gold Scroll Progress Bar */
+    #scrollProgressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #B08D26 0%, #D4AF37 50%, #FCE08B 100%);
+      z-index: 60;
+      transition: width 0.08s linear;
+    }
+
+    /* Multipage SPA View Transitions */
+    .page-view {
+      display: none;
+    }
+    .page-view.active {
+      display: block;
+      animation: pageFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes pageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Active Navigation Indicator */
+    .nav-link.is-active {
+      color: #F5C542;
+      position: relative;
+    }
+    .nav-link.is-active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #D4AF37, #FCE08B);
+    }
+
+    /* Card Hover Lift */
+    .hover-lift {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(212, 175, 55, 0.16);
+      border-color: rgba(212, 175, 55, 0.45);
+    }
+
+    /* Official WhatsApp Floating Pulse */
+    @keyframes waPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .wa-float-pulse {
+      animation: waPulse 2.4s infinite;
+    }
+
+    /* FAQ Accordion */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, opacity 0.25s ease;
+      opacity: 0;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      max-height: 260px;
+      opacity: 1;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(45deg);
+      color: #F5C542;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Accessibility: Respect Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      .page-view.active,
+      .wa-float-pulse,
+      .animate-pulse {
+        animation: none !important;
+      }
+      .hover-lift:hover {
+        transform: none !important;
+      }
+      #scrollProgressBar {
+        transition: none !important;
+      }
+    }
+  </style>
+<style id="apex-premium-system">
+:root{--apx-bg:#090a0c;--apx-panel:#111317;--apx-gold:#e2bd55;--apx-muted:#a6a8af;--apx-line:rgba(226,189,85,.17)}
+html{scroll-behavior:smooth;scroll-padding-top:100px}body{background:var(--apx-bg)!important;color:#f5f5f6!important;font-family:Inter,system-ui,sans-serif;letter-spacing:-.012em}
+::selection{background:#e2bd55;color:#111}#siteHeader{background:rgba(9,10,12,.88)!important;border-bottom:1px solid var(--apx-line)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important}
+#siteHeader .max-w-6xl,footer .max-w-6xl{max-width:1240px}#siteHeader nav a{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#b6b7bd}#siteHeader nav a:hover,#siteHeader nav a.is-active{color:#f1d47a!important}
+#siteHeader nav a.is-active:after{content:'';display:block;height:2px;margin-top:7px;background:linear-gradient(90deg,#b08d26,#fce08b);border-radius:9px}
+#mobileMenu{background:#101216!important;border-color:#292b30!important}.hero-glow{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 15%,rgba(226,189,85,.16),transparent 34%),radial-gradient(ellipse at 5% 90%,rgba(145,109,28,.12),transparent 38%),linear-gradient(135deg,#090a0c,#111317 58%,#090a0c)!important}
+.hero-glow:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.11;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 90%)}
+.hero-glow>.max-w-6xl{position:relative;z-index:1;max-width:1240px}.hero-glow h1{font-size:clamp(2.8rem,6vw,5.7rem)!important;line-height:1.02!important;letter-spacing:-.075em!important;font-weight:900!important}.hero-glow p{color:#b5b6bc!important;line-height:1.85!important}
+section .max-w-6xl{max-width:1240px}section h2{font-size:clamp(2rem,4vw,3.6rem)!important;line-height:1.06!important;letter-spacing:-.06em!important;font-weight:900!important}section h2+p{color:#a5a7ae!important;line-height:1.8!important}
+.hover-lift{border-radius:22px!important;background:linear-gradient(145deg,rgba(24,26,30,.98),rgba(15,17,20,.98))!important;border-color:rgba(255,255,255,.085)!important;box-shadow:0 15px 42px rgba(0,0,0,.2);transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s,border-color .32s!important}
+.hover-lift:hover{transform:translateY(-6px)!important;border-color:rgba(226,189,85,.42)!important;box-shadow:0 25px 60px rgba(0,0,0,.38)!important}
+.glass-card{background:rgba(17,19,23,.86)!important;border:1px solid rgba(226,189,85,.2)!important;backdrop-filter:blur(16px)}
+button,a{ -webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #f0d276!important;outline-offset:3px}
+#plans .hover-lift{overflow:visible!important;position:relative!important}#plans .hover-lift>span.absolute{z-index:5!important;top:0!important;transform:translateY(-50%)!important;white-space:nowrap!important;min-height:30px;display:inline-flex;align-items:center;justify-content:center;line-height:1.2!important;padding:7px 20px!important;border:1px solid rgba(255,239,174,.7);box-shadow:0 8px 22px rgba(226,189,85,.24)}
+#trial input,#trial select,#trial textarea{background:#17191e!important;border:1px solid #363940!important;color:#fff!important;border-radius:12px!important;min-height:48px}#trial input:focus,#trial select:focus,#trial textarea:focus{border-color:#e2bd55!important;outline:3px solid rgba(226,189,85,.14)!important}
+footer{background:#07080a!important;border-top:1px solid var(--apx-line)!important}footer a:hover{color:#f3d77c!important}
+@media(max-width:767px){#siteHeader .max-w-6xl{height:70px}.hero-glow{padding-top:44px!important;padding-bottom:52px!important}.hero-glow>.max-w-6xl{padding-left:21px!important;padding-right:21px!important}.hero-glow h1{font-size:clamp(40px,11vw,54px)!important;line-height:1.02!important}.hero-glow p{font-size:14px!important}.hero-glow .grid.lg\\:grid-cols-12{gap:28px!important}.hero-glow .grid.lg\\:grid-cols-12>div:first-child>div:nth-of-type(2){display:grid!important;grid-template-columns:1fr 1fr;gap:9px!important}.hero-glow .grid.lg\\:grid-cols-12>div:first-child>div:nth-of-type(2) a{padding:13px 8px!important;font-size:11px!important;min-height:49px}.hero-glow .grid.lg\\:grid-cols-12>div:last-child>.group>img{height:360px!important}.hover-lift{border-radius:19px!important}section .max-w-6xl{padding-left:20px!important;padding-right:20px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<style id="apex-release-polish">
+:root{--apex-bg:#090a0d;--apex-surface:#111318;--apex-surface-2:#171a20;--apex-gold:#d8b44a;--apex-gold-bright:#f3d77b;--apex-muted:#a1a1aa;--apex-line:rgba(216,180,74,.18)}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--apex-bg);color:#f4f4f5;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+::selection{background:#d8b44a;color:#090a0d}
+a,button{ -webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--apex-gold-bright)!important;outline-offset:3px}
+#scrollProgressBar{height:3px!important;background:linear-gradient(90deg,#947323,#d8b44a,#ffeb9c)!important;box-shadow:0 0 14px rgba(216,180,74,.32)}
+#siteHeader{background:rgba(9,10,13,.88)!important;border-bottom:1px solid rgba(255,255,255,.07)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important;box-shadow:0 8px 35px rgba(0,0,0,.16)}
+#siteHeader .max-w-6xl,footer .max-w-6xl{max-width:1240px}
+#siteHeader nav{gap:clamp(14px,2vw,28px)!important}
+#siteHeader .nav-link{position:relative;padding:10px 0;color:#b8b8c0;transition:color .2s ease}
+#siteHeader .nav-link:hover,#siteHeader .nav-link.is-active{color:var(--apex-gold-bright)!important}
+#siteHeader .nav-link.is-active:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--apex-gold)}
+#siteHeader a[href*="wa.me"]{border-radius:999px!important;box-shadow:0 8px 26px rgba(216,180,74,.16);transition:transform .2s,box-shadow .2s}
+#siteHeader a[href*="wa.me"]:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(216,180,74,.25)}
+#mobileMenu{background:rgba(13,14,18,.98)!important;border-top:1px solid rgba(255,255,255,.08)!important;box-shadow:0 20px 35px rgba(0,0,0,.35)}
+#mobileMenu a{display:flex;align-items:center;min-height:46px;padding:10px 14px;border-radius:12px}
+#mobileMenu a:hover,#mobileMenu a.is-active{background:rgba(216,180,74,.09);color:var(--apex-gold-bright)}
+main{min-width:0}
+main>section{isolation:isolate}
+.hero-glow{position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 12%,rgba(216,180,74,.14),transparent 34%),radial-gradient(ellipse at 6% 90%,rgba(93,73,27,.12),transparent 38%),linear-gradient(135deg,#090a0d 0%,#111318 55%,#0a0b0e 100%)!important}
+.hero-glow:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+.hero-glow h1{letter-spacing:-.055em!important;text-wrap:balance}
+.hero-glow p{line-height:1.85!important}
+.text-gold-gradient{background:linear-gradient(110deg,#f8e6a4 0%,#d8b44a 45%,#fff0b5 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important}
+section h2{letter-spacing:-.045em!important;text-wrap:balance}
+section p{ text-wrap:pretty}
+.glass-card,.hover-lift{border:1px solid rgba(255,255,255,.085)!important;background:linear-gradient(145deg,rgba(24,26,31,.94),rgba(15,16,20,.96))!important;box-shadow:0 16px 48px rgba(0,0,0,.2)!important;border-radius:22px!important}
+.hover-lift{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease!important}
+.hover-lift:hover{transform:translateY(-5px)!important;border-color:rgba(216,180,74,.34)!important;box-shadow:0 24px 60px rgba(0,0,0,.34)!important}
+button,a[role=button],a.rounded-xl,a.rounded-full{transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
+button:active,a[role=button]:active{transform:scale(.985)}
+img{max-width:100%}
+footer{background:#07080a!important;border-top:1px solid rgba(216,180,74,.15)!important}
+footer a{transition:color .2s}
+#mobileMenuBtn{min-width:44px;min-height:44px;border-radius:12px}
+input,select,textarea{max-width:100%}
+@media(max-width:767px){
+  #siteHeader .max-w-6xl{height:68px!important}
+  #siteHeader .font-display.text-lg{font-size:17px!important}
+  .hero-glow{padding-top:44px!important;padding-bottom:50px!important}
+  .hero-glow h1{font-size:clamp(38px,10.8vw,52px)!important;line-height:1.03!important}
+  .hero-glow .grid{row-gap:28px!important}
+  .hero-glow .group{border-radius:22px!important;overflow:hidden}
+  section{scroll-margin-top:82px}
+  section h2{font-size:clamp(30px,8.5vw,42px)!important;line-height:1.08!important}
+  .max-w-6xl{max-width:100%}
+  footer{padding-top:42px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Apex Career Academy">
+<meta name="theme-color" content="#090a0d">
+</head><body class="font-sans antialiased selection:bg-gold-500/30 selection:text-gold-300 flex flex-col min-h-screen"><div aria-hidden="true" id="scrollProgressBar"></div><header class="sticky top-0 z-50 glass-nav" id="siteHeader">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 group" href="index.html">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 text-obsidian-950 flex items-center justify-center shadow-lg shadow-gold-500/20 group-hover:brightness-110 transition-all">
+<!-- Crisp Graduation Cap SVG -->
+<svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" viewbox="0 0 24 24">
+<path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+<path d="M6 12.5v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"></path>
+<path d="M22 10v6"></path>
+</svg>
+</div>
+<div class="leading-tight">
+<span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white">Apex Career</span>
+<span class="block text-[10px] font-bold uppercase tracking-[0.2em] text-gold-400">Academy</span>
+</div>
+</a>
+<!-- Desktop Navigation (5 Distinct Pages) -->
+<nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-sm font-semibold text-zinc-400">
+<a class="nav-link hover:text-gold-400 transition-colors" data-route="home" href="index.html">Home</a>
+<a class="nav-link hover:text-gold-400 transition-colors" data-route="courses" href="courses.html">Courses</a>
+<a class="nav-link hover:text-gold-400 transition-colors" data-route="about" href="about.html">About &amp; Faculty</a>
+<a class="nav-link is-active hover:text-gold-400 transition-colors" data-route="pricing" href="fees.html">Pricing</a>
+<a class="nav-link hover:text-gold-400 transition-colors" data-route="contact" href="admissions.html">Contact</a>
+</nav>
+<!-- Desktop CTA & Mobile Menu Toggle -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-obsidian-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-gold-500/20 hover:brightness-110 active:scale-[0.98] transition-all" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20would%20like%20to%20book%20a%20Free%20Demo%20class." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+<!-- Official WhatsApp Logo SVG -->
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.84-9.9 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"></path>
+</svg>
+<span>Free Demo</span>
+</a>
+<!-- Mobile Hamburger Menu Button -->
+<button aria-expanded="false" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-zinc-300 hover:bg-obsidian-800 hover:text-gold-400 transition-colors" id="mobileMenuBtn" type="button">
+<svg class="w-6 h-6" fill="none" id="menuIconOpen" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16"></path>
+</svg>
+<svg class="w-6 h-6 hidden" fill="none" id="menuIconClose" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M18 6L6 18M6 6l12 12"></path>
+</svg>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-obsidian-900 border-t border-zinc-800 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl" id="mobileMenu">
+<a class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400 transition-colors" data-route="home" href="index.html">Home</a>
+<a class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400 transition-colors" data-route="courses" href="courses.html">Courses</a>
+<a class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400 transition-colors" data-route="about" href="about.html">About &amp; Faculty</a>
+<a class="transition-colors block mobile-nav-link py-2.5 hover:bg-obsidian-800 px-4 rounded-xl text-sm is-active hover:text-gold-400 font-semibold text-zinc-200" data-route="pricing" href="fees.html">Pricing / Fees</a>
+<a class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400 transition-colors" data-route="contact" href="admissions.html">Contact &amp; Admissions</a>
+<div class="pt-3 flex flex-col gap-2">
+<a class="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl border border-zinc-700 text-zinc-200 text-sm font-semibold" href="tel:+919335952611">
+          Call +91 93359 52611
+        </a>
+<a class="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-obsidian-950 text-sm font-bold" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20would%20like%20to%20book%20a%20Free%20Demo%20class." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.84-9.9 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"></path>
+</svg>
+<span>Book Free Demo</span>
+</a>
+</div>
+</div>
+</header><main class="flex-1"><section class="" data-page="pricing" id="page-pricing" style="display:block;">
+<div class="py-14 sm:py-20 bg-obsidian-950">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-10">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Transparent Fee Structure</span>
+<h1 class="mt-2 font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight">Plans &amp; Fees</h1>
+<p class="mt-3 text-zinc-400 text-sm sm:text-base">
+              Affordable INR fee packages with no hidden charges. Switch between Monthly and Annual billing to save up to 20%.
+            </p>
+</div>
+<!-- Monthly / Annual Billing Toggle -->
+<div class="flex items-center justify-center gap-3 mb-12">
+<span class="text-sm font-bold text-white" id="labelMonthly">Monthly</span>
+<button aria-checked="false" aria-label="Toggle annual billing" class="relative w-14 h-8 rounded-full bg-obsidian-800 border border-gold-500/40 transition-colors focus:outline-none" id="billingToggle" role="switch" type="button">
+<span class="absolute top-1 left-1 w-5 h-5 rounded-full bg-gold-400 transition-transform duration-200" id="billingKnob"></span>
+</button>
+<span class="text-sm font-semibold text-zinc-400" id="labelAnnual">Annual <span class="ml-1 px-2 py-0.5 rounded-full bg-gold-500/15 text-gold-300 text-[10px] font-bold">Save 20%</span></span>
+</div>
+<!-- 3 Pricing Tiers -->
+<div class="grid md:grid-cols-3 gap-6 lg:gap-8 items-stretch mb-16">
+<!-- Tier 1: Monthly Pass -->
+<div class="hover-lift rounded-3xl border border-zinc-800 bg-obsidian-900 p-7 flex flex-col justify-between">
+<div>
+<h2 class="font-display font-bold text-lg text-white">Monthly Pass</h2>
+<p class="text-xs text-zinc-400 mt-1">Flexible access to single-batch coaching</p>
+<div class="mt-5 flex items-baseline gap-1">
+<span class="price-value font-display font-extrabold text-4xl text-white tabular-nums" data-annual="₹960" data-monthly="₹1,200">₹1,200</span>
+<span class="text-xs text-zinc-400">/ month</span>
+</div>
+<ul class="mt-6 space-y-3 text-sm text-zinc-300">
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>1 Core Batch Enrollment</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Printed Class Notes &amp; PDFs</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Sunday Mock Test Access</span></li>
+</ul>
+</div>
+<a class="mt-8 block text-center w-full py-3.5 rounded-xl border border-gold-500/50 text-gold-300 font-bold text-sm hover:bg-gold-500/10 transition-colors" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20am%20interested%20in%20the%20Monthly%20Pass." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+                Choose Monthly Pass
+              </a>
+</div>
+<!-- Tier 2: Quarterly Pro (Popular) -->
+<div class="hover-lift rounded-3xl border-2 border-gold-400 bg-gradient-to-b from-obsidian-800 to-obsidian-900 p-7 flex flex-col justify-between shadow-2xl relative">
+<span class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-gold-400 to-gold-500 text-obsidian-950 text-[11px] font-extrabold uppercase tracking-wider">Most Popular</span>
+<div>
+<h2 class="font-display font-bold text-lg text-white">Quarterly Pro</h2>
+<p class="text-xs text-gold-300/90 mt-1">Ideal for focused exam &amp; skill mastery</p>
+<div class="mt-5 flex items-baseline gap-1">
+<span class="price-value font-display font-extrabold text-4xl text-gold-gradient tabular-nums" data-annual="₹2,399" data-monthly="₹2,999">₹2,999</span>
+<span class="text-xs text-zinc-400">/ quarter</span>
+</div>
+<ul class="mt-6 space-y-3 text-sm text-zinc-200">
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Up to 2 Batches (Exam + Skills)</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Daily Library &amp; Doubt Desk</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Weekly Analytics Test Report</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>WhatsApp Mentor Support</span></li>
+</ul>
+</div>
+<a class="mt-8 block text-center w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-obsidian-950 font-extrabold text-sm hover:brightness-110 transition-all" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20am%20interested%20in%20the%20Quarterly%20Pro%20Plan." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+                Choose Quarterly Pro
+              </a>
+</div>
+<!-- Tier 3: Annual Complete Batch -->
+<div class="hover-lift rounded-3xl border border-zinc-800 bg-obsidian-900 p-7 flex flex-col justify-between">
+<div>
+<h2 class="font-display font-bold text-lg text-white">Annual Complete Batch</h2>
+<p class="text-xs text-zinc-400 mt-1">All-access year-round preparation</p>
+<div class="mt-5 flex items-baseline gap-1">
+<span class="price-value font-display font-extrabold text-4xl text-white tabular-nums" data-annual="₹7,999" data-monthly="₹9,999">₹9,999</span>
+<span class="text-xs text-zinc-400">/ year</span>
+</div>
+<ul class="mt-6 space-y-3 text-sm text-zinc-300">
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>All Competitive + Skill Courses</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Unlimited Mock Tests &amp; Revision</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>1-on-1 Interview Prep Sessions</span></li>
+<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Priority Seat in Digital Lab</span></li>
+</ul>
+</div>
+<a class="mt-8 block text-center w-full py-3.5 rounded-xl border border-gold-500/50 text-gold-300 font-bold text-sm hover:bg-gold-500/10 transition-colors" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20am%20interested%20in%20the%20Annual%20Complete%20Batch." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+                Choose Annual Batch
+              </a>
+</div>
+</div>
+<!-- Interactive FAQ Accordion -->
+<div class="max-w-3xl mx-auto">
+<h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white text-center mb-8">Frequently Asked Questions</h2>
+<div class="space-y-3">
+<div class="faq-item rounded-2xl border border-zinc-800 bg-obsidian-900" data-open="false">
+<button class="faq-toggle w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-display font-bold text-sm sm:text-base text-white">Can I attend a free demo class before paying?</span>
+<svg class="faq-icon w-5 h-5 text-zinc-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
+</button>
+<div class="faq-content px-5">
+<p class="pb-4 text-sm text-zinc-400 leading-relaxed">Yes! Every new student can attend 2 complimentary demo classes. Message us on WhatsApp at +91 93359 52611 to reserve your seat.</p>
+</div>
+</div>
+<div class="faq-item rounded-2xl border border-zinc-800 bg-obsidian-900" data-open="false">
+<button class="faq-toggle w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-display font-bold text-sm sm:text-base text-white">Are study materials included in the fee?</span>
+<svg class="faq-icon w-5 h-5 text-zinc-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
+</button>
+<div class="faq-content px-5">
+<p class="pb-4 text-sm text-zinc-400 leading-relaxed">Yes, all printed notes, practice sheets, and weekly mock tests are included with no extra registration fees.</p>
+</div>
+</div>
+<div class="faq-item rounded-2xl border border-zinc-800 bg-obsidian-900" data-open="false">
+<button class="faq-toggle w-full px-5 py-4 flex items-center justify-between text-left gap-4" type="button">
+<span class="font-display font-bold text-sm sm:text-base text-white">Do you offer installment options?</span>
+<svg class="faq-icon w-5 h-5 text-zinc-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
+</button>
+<div class="faq-content px-5">
+<p class="pb-4 text-sm text-zinc-400 leading-relaxed">Yes, Quarterly and Annual packages can be paid in easy UPI or cash installments. Speak with our admissions desk for details.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section></main><footer class="bg-obsidian-900 text-zinc-400 border-t border-zinc-800 pt-14 pb-10">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 pb-10 border-b border-zinc-800">
+<div>
+<div class="flex items-center gap-2.5 text-white mb-4">
+<div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 text-obsidian-950 flex items-center justify-center">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" viewbox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"></path><path d="M6 12.5v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"></path></svg>
+</div>
+<span class="font-display font-extrabold text-lg">Apex Career Academy</span>
+</div>
+<p class="text-sm leading-relaxed">
+            Premier competitive exam coaching, Spoken English, and digital skills institute built for focused student success.
+          </p>
+</div>
+<div>
+<h3 class="font-display font-bold text-white text-xs uppercase tracking-[0.2em] mb-4">Quick Links</h3>
+<div class="grid grid-cols-2 gap-2 text-sm">
+<a class="hover:text-gold-400 transition-colors" href="index.html">Home</a>
+<a class="hover:text-gold-400 transition-colors" href="courses.html">Courses</a>
+<a class="hover:text-gold-400 transition-colors" href="about.html">About &amp; Faculty</a>
+<a class="hover:text-gold-400 transition-colors" href="fees.html">Pricing / Fees</a>
+<a class="hover:text-gold-400 transition-colors" href="admissions.html">Contact</a>
+</div>
+</div>
+<div>
+<h3 class="font-display font-bold text-white text-xs uppercase tracking-[0.2em] mb-4">Admissions Desk</h3>
+<div class="space-y-2.5 text-sm">
+<a class="block text-white font-semibold hover:text-gold-400 transition-colors" href="tel:+919335952611">+91 93359 52611</a>
+<a class="block text-zinc-400 hover:text-white transition-colors" href="mailto:sangamsir777@gmail.com">sangamsir777@gmail.com</a>
+<a class="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-bold hover:brightness-95 transition-all" href="https://wa.me/919335952611" rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.84-9.9 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"></path>
+</svg>
+<span>WhatsApp Desk</span>
+</a>
+</div>
+</div>
+</div>
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
+<p>© 2026 Apex Career Academy. All rights reserved.</p>
+<p class="px-3 py-1 rounded-full bg-obsidian-950 border border-zinc-800 text-zinc-300 font-medium">Built by Sangam</p>
+</div>
+</div>
+</footer><a aria-label="Chat on WhatsApp" class="group fixed bottom-5 right-5 z-50 flex items-center gap-2.5" href="https://wa.me/919335952611?text=Hello%20Apex%20Career%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20admissions." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer">
+<span class="hidden sm:inline-block px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/30 text-gold-300 text-xs font-semibold shadow-lg opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all pointer-events-none">
+      Chat on WhatsApp
+    </span>
+<span class="wa-float-pulse w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-xl hover:scale-105 active:scale-95 transition-transform">
+<svg aria-hidden="true" class="w-7 h-7 fill-current" viewbox="0 0 24 24">
+<path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.84-9.9 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"></path>
+</svg>
+</span>
+</a><script>
+(()=>{
+ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+ const btn=$('#mobileMenuBtn'),menu=$('#mobileMenu'),open=$('#menuIconOpen'),close=$('#menuIconClose');
+ function menuState(v){if(!btn||!menu)return;menu.classList.toggle('hidden',!v);open?.classList.toggle('hidden',v);close?.classList.toggle('hidden',!v);btn.setAttribute('aria-expanded',String(v));}
+ btn?.addEventListener('click',()=>menuState(menu.classList.contains('hidden')));
+ $$('.mobile-nav-link').forEach(a=>a.addEventListener('click',()=>menuState(false)));
+ const bar=$('#scrollProgressBar');function progress(){if(!bar)return;let max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'}addEventListener('scroll',progress,{passive:true});progress();
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function count(el){if(el.dataset.counted)return;el.dataset.counted='1';let target=Number(el.dataset.target||0),dec=Number(el.dataset.decimals||0),suffix=el.dataset.suffix||'';if(reduced){el.textContent=(dec?target.toFixed(dec):Math.round(target).toLocaleString('en-IN'))+suffix;return}let start=performance.now();function step(t){let p=Math.min(1,(t-start)/1300),v=target*(1-Math.pow(1-p,3));el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-IN'))+suffix;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+ if('IntersectionObserver'in window){let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);io.unobserve(e.target)}}),{threshold:.25});$$('.counter').forEach(x=>io.observe(x))}else $$('.counter').forEach(count);
+ const filters=$$('.course-filter-btn'),cards=$$('.course-card');filters.forEach(b=>b.addEventListener('click',()=>{let f=b.dataset.filter;filters.forEach(x=>{let active=x===b;x.classList.toggle('bg-gradient-to-r',active);x.classList.toggle('from-gold-400',active);x.classList.toggle('to-gold-500',active);x.classList.toggle('text-obsidian-950',active);x.classList.toggle('bg-obsidian-900',!active);x.classList.toggle('text-zinc-300',!active)});cards.forEach(c=>c.classList.toggle('hidden',f!=='all'&&c.dataset.category!==f))}));
+ const toggle=$('#billingToggle'),knob=$('#billingKnob'),monthly=$('#labelMonthly'),annual=$('#labelAnnual');let yearly=false;toggle?.addEventListener('click',()=>{yearly=!yearly;toggle.setAttribute('aria-checked',String(yearly));if(knob)knob.style.transform=yearly?'translateX(24px)':'translateX(0)';monthly?.classList.toggle('text-white',!yearly);monthly?.classList.toggle('text-zinc-400',yearly);annual?.classList.toggle('text-white',yearly);annual?.classList.toggle('text-zinc-400',!yearly);$$('.price-value').forEach(x=>x.textContent=yearly?x.dataset.annual:x.dataset.monthly)});
+ $$('.faq-item').forEach(item=>{let t=$('.faq-toggle',item);t?.addEventListener('click',()=>{let was=item.dataset.open==='true';$$('.faq-item').forEach(x=>x.dataset.open='false');item.dataset.open=was?'false':'true'})});
+ const form=$('#admissionForm');form?.addEventListener('submit',e=>{e.preventDefault();let name=$('#studentName')?.value.trim(),phone=$('#studentPhone')?.value.trim(),course=$('#courseSelect')?.value,msg=$('#studentMessage')?.value.trim()||'Interested in admission details and free demo class.',feedback=$('#formFeedback');if(!name||!phone){if(feedback){feedback.textContent='Please enter your full name and phone number.';feedback.classList.remove('hidden')}return}let text=`Hello Apex Career Academy,\nI would like to submit an Admission Inquiry.\n\nName: ${name}\nPhone: ${phone}\nCourse: ${course}\nMessage: ${msg}`;if(feedback){feedback.textContent='Opening WhatsApp with your admission inquiry…';feedback.classList.remove('hidden')}window.open('https://wa.me/919335952611?text='+encodeURIComponent(text),'_blank','noopener,noreferrer')});
+})();
+</script></body></html>
